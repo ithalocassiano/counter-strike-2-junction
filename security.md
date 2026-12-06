@@ -157,6 +157,6 @@ did nothing" when they simply never restarted.
 
 ---
 
-*Counter-Strike 2 · Updated 2026-12-05 · Shared under the MIT License*
+*Counter-Strike 2 · Updated 2026-12-06 · Shared under the MIT License*
 
-<!-- updated 2026-12-05 -->
+<!-- updated 2026-12-06 -->
